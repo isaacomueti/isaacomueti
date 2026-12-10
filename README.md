@@ -19,7 +19,7 @@ Most of that work is client code in private repositories, so this page links to 
 | **3 months against a 6-month estimate** | Full recruitment platform, while leading the dev team |
 | **MVP in 3 days** | Investor-deadline build for ALLY; first ticket sold before launch |
 | **250+ lawyers in month one** | Legal5, a solo build on the App Store and Google Play |
-| **Live in 195+ countries** | Delightful Haven, global e-commerce with two payment gateways |
+| **Built to sell in 195+ countries** | Delightful Haven, global e-commerce with two payment gateways ([code](https://github.com/isaacomueti/delightful-haven)) |
 | **Acquired after launch** | Slide-In, Nigeria's first P2P housing exchange |
 
 ### 🚀 Live products I've built
@@ -31,9 +31,22 @@ Most of that work is client code in private repositories, so this page links to 
 | [HutBridge](https://hutbridge.com) | PropTech marketplace with AI matching and ID verification | Next.js, Supabase, WebRTC, OpenAI |
 | [ALLY](https://gowithally.com) | Event ticketing with instalment payments | Node.js, Paystack webhooks, MySQL |
 | [AIVRA Mobility](https://www.aivramobility.com) | Mobility platform with a partner portal and a live site editor | React 19, TanStack Start, Supabase |
-| [Delightful Haven](https://delightfulhaven.com) | Global gifting e-commerce | React, Supabase, Flutterwave, Paystack |
 | [House of Bleue](https://www.houseofbleue.com) | Fashion house storefront with made-to-measure orders | React, Supabase, Flutterwave |
 | [USTUBE](https://ustube.com.ng) | Watch YouTube together, in sync, with video calls | Next.js, WebSockets, WebRTC |
+
+### 🧩 Open-source portfolio projects
+
+Code I can share in full: sites that never launched or are no longer trading, with all keys removed.
+
+| Repo | What it is |
+|---|---|
+| [delightful-haven](https://github.com/isaacomueti/delightful-haven) | Global gifting e-commerce: Paystack and Flutterwave webhooks, shipment tracking, referrals, and an admin back office with analytics and an email CRM |
+| [yemi-kings-studio](https://github.com/isaacomueti/yemi-kings-studio) | Photography studio site with bookings and password-protected private client galleries |
+| [lux-lifestyle-concierge](https://github.com/isaacomueti/lux-lifestyle-concierge) | Luxury concierge site with a Supabase-backed CMS and admin panel |
+| [paul-foh-sales-advisor](https://github.com/isaacomueti/paul-foh-sales-advisor) | Personal brand site for a sales advisor: booking, podcast hub, store |
+| [haoma-worgwu-portfolio](https://github.com/isaacomueti/haoma-worgwu-portfolio) | Concept personal brand site for a LinkedIn growth expert (TanStack Start SSR) |
+| [vouchify-waitlist](https://github.com/isaacomueti/vouchify-waitlist) | Pre-launch waitlist site for a deals platform |
+| [Giant](https://github.com/isaacomueti/Giant) | Foundation of my Nigerian politics game: deterministic simulation and isometric map |
 
 ### 🎮 Games I've built (solo)
 
