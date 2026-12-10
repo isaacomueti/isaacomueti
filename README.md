@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Isaac Omueti 👋</h1>
+<h1 align="center">Hi, I'm Isaac Omueti 👋🏽</h1>
 <h3 align="center">Founding Engineer & Full-Stack Product Engineer · Design → Build → Launch</h3>
 
 <p align="center">
